@@ -1,7 +1,7 @@
 
 
-I am a physicist / materials scientist, currently the director of the Argonne
-Microelectronics Institute and a staff scientist at
+I am a physicist, currently the director of the Argonne
+Microelectronics Institute and a senior scientist at
 [Argonne National Laboratory](https://www.anl.gov/profile/angel-yanguasgil)'s
 Applied Materials Division.
 
