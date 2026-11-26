@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Random thoughts
+title: Blog
 ---
 
 A collection of random thoughts 
